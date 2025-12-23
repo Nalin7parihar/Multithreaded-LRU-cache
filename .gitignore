@@ -1,0 +1,70 @@
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Executables
+lru_benchmark
+lru_tests
+*.out
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.user
+*.autosave
+
+# Object files and libraries
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Dependencies
+*.dep
+.dependencies/
+
+# Profiling and coverage
+*.gcov
+*.gcda
+*.gcno
+perf.data
+perf.data.old
+coverage/
+*.prof
+
+# Temporary files
+*.tmp
+*.backup
+*.log
+
+# Distribution and packaging
+dist/
+release/
+*.tar.gz
+*.zip
+
+# Test outputs
+test-results/
+*.xml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Documentation generated files
+docs/_build/
+docs/.doctrees/
